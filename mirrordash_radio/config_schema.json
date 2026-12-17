@@ -8,7 +8,7 @@
     "stations": {
       "type": "array",
       "title": "Stations",
-      "description": "The stations, in the order a double press steps through them.",
+      "description": "In the order a double press steps through them.",
       "default": [
         {"station": "Sveriges Radio P1"},
         {"station": "Sveriges Radio P3"}
@@ -19,7 +19,8 @@
           "station": {
             "type": "string",
             "title": "Station",
-            "description": "Its name, such as Sveriges Radio P4 Göteborg or Mix Megapol, looked up in Radio Browser; or the stream's address (https://…)."
+            "description": "A station name, or the stream's address.",
+            "help": "A name such as Sveriges Radio P4 Göteborg or Mix Megapol is looked up in Radio Browser. A stream's address starts with https://."
           }
         },
         "required": ["station"],
@@ -33,7 +34,8 @@
       "maximum": 100,
       "default": 35,
       "title": "Volume",
-      "description": "How loud, as it sounds (0-100). The Settings tab's volume sets the whole mirror's."
+      "description": "How loud, as it sounds (0-100).",
+      "help": "The Settings tab's volume sets the whole mirror's."
     },
     "output": {
       "type": "string",
@@ -41,7 +43,8 @@
       "enum_titles": ["3.5 mm jack", "The screen (HDMI)"],
       "default": "jack",
       "title": "Speakers",
-      "description": "Where the sound goes. The screen only if it has speakers: one without them stays silent."
+      "description": "Where the sound goes.",
+      "help": "Choose the screen only if it has speakers: one without them stays silent."
     },
     "autoplay": {
       "type": "boolean",
@@ -56,8 +59,8 @@
       "enum_titles": ["None", "Button 1", "Button 2", "Button 3", "Button 4"],
       "default": "",
       "title": "Button",
-      "description": "The mirror's button that controls the radio: one press plays or stops, two go to the next station.",
-      "help": "Set that button's own actions to nothing in the Hardware tab."
+      "description": "The mirror's button that controls the radio.",
+      "help": "One press plays or stops, two go to the next station.\n\nSet that button's own actions to nothing in the Hardware tab."
     },
     "show_logo": {
       "type": "boolean",
@@ -71,7 +74,8 @@
       "format": "password",
       "default": "",
       "title": "Access token",
-      "description": "Lets a phone shortcut start, stop or send a stream to the radio (see its README). Empty: nobody can."
+      "description": "Lets a phone shortcut control it. Empty: nobody can.",
+      "help": "Lets a phone shortcut start, stop or send a stream to the radio (see its README)."
     }
   },
   "exposes": {
